@@ -20,7 +20,7 @@ Avoid specifying how things are done focus on what. Too much how makes the requi
 * Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior.
 
 ## Example
-In the basic Hangman project, there are only one actor (Gamer) and three use cases (Start, Play and Quit Game). The Start Game and Quit Game use cases are really mostly out of necessity (often called sub-function level), and Play Game is what the Gamer actually wants to do (often called user goal level). While both Start and Quit are quite self-explanatory in themselves they will be used as simple examples of fully dressed use cases.
+In the basic [Hangman Use Case Diagram](https://docs.google.com/drawings/d/1qA-v401mk8plPYP4ySIL6nLmPY9k3jFe7C7tpW_vVng/edit?usp=sharing), there are only one actor (Gamer) and three use cases (Start, Play and Quit Game). The Start Game and Quit Game use cases are really mostly out of necessity (often called sub-function level), and Play Game is what the Gamer actually wants to do (often called user goal level). While both Start and Quit are quite self-explanatory in themselves they will be used as simple examples of fully dressed use cases.
 
 ### UC 1 Start Game
 

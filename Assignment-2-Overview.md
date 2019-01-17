@@ -57,6 +57,7 @@ Postcondition: The game is terminated.
 3. The user confirms.
 4. The system terminates.
 
-**Alternate scenarios**
+**Alternative scenarios**
+
 3.1. The user does not confirm
   1. The system returns to its previous state

@@ -73,9 +73,9 @@ Models can be used for different purposes, for example, they can provide a bluep
 In this task, we will model the behavior of the system using a UML state machine. A state machine is basically a graph of states and transitions between these states. Transitions are labeled with events that guide what transition should be used. The state machine approach of modeling is very useful to understand flaws (missing behavior) in the system behavior (i.e. what will happen if this event occurs in this state).
 
 ### Example
-Based on the three use cases for the game a state machine will look something like the image. We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
+Based on the three use cases for the game a state machine will look something like the [Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing). We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
 
-[Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing)
+
 
 ### Todo Play Game State Machine
 Create a state machine for playing the game. Create this as a separate diagram, but remember that it must handle the "Terminate" event.

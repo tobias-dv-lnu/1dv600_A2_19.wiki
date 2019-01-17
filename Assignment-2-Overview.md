@@ -62,7 +62,7 @@ Postcondition: The game is terminated.
 Add any other Actors and/or Use Cases based on your vision to the Use Case Diagram. Note that this does not mean that you "promise" to fulfill these but rather that you are thinking about them in your future project.
 
 ## Todo - Fully Dressed use case
-Write a fully dressed use case for requirement UC 2 Play Game. Note that there should be an option to quit the game directly when playing.
+Write a fully dressed use case for requirement UC 2 Play Game. Note that there should be an option to quit the game (i.e. execute UC 3) and go back to the main menu when playing.
 
 ## Task Modeling Behavior
 

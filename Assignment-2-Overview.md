@@ -36,8 +36,7 @@ Postcondition: the game menu is shown.
 
 _Repeat from step 2_
 
-**Alternative scenarios**
-
+####Alternative scenarios
 3.1 The Gamer makes the choice to quit the game.
   1. The system quits the game (see Use Case 2)
 
@@ -46,26 +45,46 @@ _Repeat from step 2_
   2. Goto 2
 
 ### UC 3 Quit Game
-
 Precondition: The game is started.
 
 Postcondition: The game is terminated.
 
-**Main scenario**
+####Main scenario**
 1. Starts when the user wants to quit the game.
 2. The system prompts for confirmation.
 3. The user confirms.
 4. The system terminates.
 
-**Alternative scenarios**
-
+#### Alternative scenarios
 3.1. The user does not confirm
   1. The system returns to its previous state
 
-## Task - Expand the use case model
+## Todo - Expand the use case model
 Add any other Actors and/or Use Cases based on your vision to the Use Case Diagram. Note that this does not mean that you "promise" to fulfill these but rather that you are thinking about them in your future project.
 
-## Task - Fully Dressed use case
+## Todo - Fully Dressed use case
 Write a fully dressed use case for requirement UC 2 Play Game. Note that there should be an option to quit the game directly when playing.
 
+## Task Modeling Behavior
 
+There are several ways to model different aspects of software systems. This means that you have to think about what you want to model, why and then select an appropriate modeling approach. This also means that it is unusual to model an entire system in detail, rather focus on either really detailed models for specific parts, and/or overview model that gives the broad idea/structure of the system.
+Models can be used for different purposes, for example, they can provide a blueprint for future implementation, they can be used as a tool to understand implementation that is already there and they can be used to find weaknesses/flaws/missing aspects in the requirements.
+
+In this task, we will model the behavior of the system using a UML state machine. A state machine is basically a graph of states and transitions between these states. Transitions are labeled with events that guide what transition should be used. The state machine approach of modeling is very useful to understand flaws (missing behavior) in the system behavior (i.e. what will happen if this event occurs in this state).
+
+### Example
+Based on the three use cases for the game a state machine will look something like the image. We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
+
+### Todo Play Game State Machine
+Create a state machine for playing the game. Create this as a separate diagram, but remember that it must handle the "Terminate" event.
+
+### Todo Implement
+Implement what you have modeled, you should now be able to navigate the menu and play the game. Do **not** spend time on the "hangman" drawing, instead just present the number of attempts left as a number. You can refine this at a later stage.
+
+## Task Modeling Structure
+In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a file as a common denominator.
+
+While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. 
+
+### Todo Class Diagram
+Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram. 

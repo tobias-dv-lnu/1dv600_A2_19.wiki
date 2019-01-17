@@ -75,7 +75,7 @@ In this task, we will model the behavior of the system using a UML state machine
 ### Example
 Based on the three use cases for the game a state machine will look something like the image. We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
 
-![](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing)
+[Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing)
 
 ### Todo Play Game State Machine
 Create a state machine for playing the game. Create this as a separate diagram, but remember that it must handle the "Terminate" event.

@@ -32,7 +32,8 @@ Postcondition: the game menu is shown.
 1. Starts when the user wants to begin a session of the hangman game.
 2. The system presents the main menu with a title, the option to play and quit the game.
 3. The Gamer makes the choice to start the game.
-4. The system starts the game (see Use Case 2)
+4. The system starts the game (see Use Case 2).
+
 _Repeat from step 2_
 
 **Alternative scenarios**
@@ -58,4 +59,4 @@ Postcondition: The game is terminated.
 
 **Alternate scenarios**
 3.1. The user does not confirm
-  1. The system returns to it's previous state
+  1. The system returns to its previous state

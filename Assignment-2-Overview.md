@@ -74,12 +74,10 @@ In this task, we will model the behavior of the system using a UML state machine
 ### Example
 Based on the three use cases for the game a state machine will look something like the [Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing). We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
 
-
-
-### Todo Play Game State Machine
+### Todo: Play Game State Machine
 Create a state machine for playing the game. Create this as a separate diagram, but remember that it must handle the "Terminate" event.
 
-### Todo Implement
+### Todo: Implement
 Implement what you have modeled, you should now be able to navigate the menu and play the game. Do **not** spend time on the "hangman" drawing, instead just present the number of attempts left as a number. You can refine this at a later stage.
 
 ## Task Modeling Structure
@@ -89,5 +87,16 @@ While not fully standard we can use the UML class diagram to model the files and
 
 [Example Class Diagram](https://docs.google.com/drawings/d/13sjzrNTBUGgx78f8yL57BOnl5wnA2QOvoDmhva49Ns4/edit?usp=sharing)
 
-### Todo Class Diagram
-Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram. 
+### Todo: Class Diagram
+Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram.
+
+# What to hand in
+This should be present under a release named "Assignment 2" in your repository.
+Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
+
+* Time Log
+* Updated Use Case Diagram
+* Fully Dressed use case diagram for "Play Game" use case.
+* State Machine Diagram for "Play Game"
+* Implementation
+* Class diagram

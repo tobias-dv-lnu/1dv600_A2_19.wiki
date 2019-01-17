@@ -47,14 +47,15 @@ _Repeat from step 2_
 ### UC 3 Quit Game
 
 Precondition: The game is started.
+
 Postcondition: The game is terminated.
 
-Main scenario
+**Main scenario**
 1. Starts when the user wants to quit the game.
 2. The system prompts for confirmation.
 3. The user confirms.
 4. The system terminates.
 
-Alternate scenarios.
+**Alternate scenarios**
 3.1. The user does not confirm
   1. The system returns to it's previous state

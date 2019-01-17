@@ -27,7 +27,7 @@ Precondition: none.
 
 Postcondition: the game menu is shown.
 
-**Main scenario**
+#### Main scenario
 1. Starts when the user wants to begin a session of the hangman game.
 2. The system presents the main menu with a title, the option to play and quit the game.
 3. The Gamer makes the choice to start the game.
@@ -48,7 +48,7 @@ Precondition: The game is started.
 
 Postcondition: The game is terminated.
 
-####Main scenario**
+#### Main scenario
 1. Starts when the user wants to quit the game.
 2. The system prompts for confirmation.
 3. The user confirms.

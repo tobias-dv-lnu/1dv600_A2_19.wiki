@@ -4,7 +4,6 @@ In this assignment, you will start to realize the project. The goal is to have a
 Estimate the time for the assignment completion in your time log. I.e. read the assignment, break it down into chunks and estimate the time for these chunks. Remember to track the actual time as you progress.
 
 # Task 2 - Requirements
-Introduction
 It is important to get a feeling for what needs to be done at some level of detail before deciding on how to do it. To aid in this we collect requirements in different forms. In this project, Use Cases will be the primary artifact for dealing with.
 
 In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization on what our system is supposed to do, who use the system (primary actors) and what our system relies on upon (secondary actors).

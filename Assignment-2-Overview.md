@@ -44,7 +44,7 @@ _Repeat from step 2_
   2. Goto 2
 
 ### UC 3 Quit Game
-Precondition: The game is started.
+Precondition: The game is running.
 
 Postcondition: The game is terminated.
 

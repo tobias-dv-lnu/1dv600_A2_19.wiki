@@ -87,5 +87,7 @@ In software projects, it is important to divide the source code in some way. The
 
 While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. 
 
+[Example Class Diagram](https://docs.google.com/drawings/d/13sjzrNTBUGgx78f8yL57BOnl5wnA2QOvoDmhva49Ns4/edit?usp=sharing)
+
 ### Todo Class Diagram
 Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram. 

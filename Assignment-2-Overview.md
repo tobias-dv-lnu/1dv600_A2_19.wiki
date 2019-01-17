@@ -61,3 +61,11 @@ Postcondition: The game is terminated.
 
 3.1. The user does not confirm
   1. The system returns to its previous state
+
+## Task - Expand the use case model
+Add any other Actors and/or Use Cases based on your vision to the Use Case Diagram. Note that this does not mean that you "promise" to fulfill these but rather that you are thinking about them in your future project.
+
+## Task - Fully Dressed use case
+Write a fully dressed use case for requirement UC 2 Play Game. Note that there should be an option to quit the game directly when playing.
+
+

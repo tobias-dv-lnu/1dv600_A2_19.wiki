@@ -24,7 +24,7 @@ In the basic Hangman project, there are only one actor (Gamer) and three use cas
 
 UC 1 Start Game
 
-Pre condition: none
+Pre condition: none.
 Post condition: the game menu is shown.
 
 Main scenario

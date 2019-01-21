@@ -10,6 +10,8 @@ In UML the Use Case diagram is used to get an overview of the Use Cases and the 
 
 The Use Cases themselves are text describing the flow of events in the form of scenarios. In some cases, the level of detail can be very high (fully dressed style) in others a sentence or two may suffice (casual style) or maybe even just the name says all (named style). Usually, there are a bunch of use cases in the project at different levels of detail, some will remain at the named or casual level others will need to get fully dressed.
 
+All artifacts (text, diagrams, pictures etc) used to capture requirements are called the Use Case Model.
+
 ## Rules for writing good scenarios
 
 Separate the actor and system behavior. A good rule of thumb is to have one step actor and one step system.
@@ -70,10 +72,12 @@ For a _chanse_ to get a higher grade on this task, you should also write a fully
 
 ## Task Modeling Behavior
 
-There are several ways to model different aspects of software systems. This means that you have to think about what you want to model, why and then select an appropriate modeling approach. This also means that it is unusual to model an entire system in detail, rather focus on either really detailed models for specific parts, and/or overview model that gives the broad idea/structure of the system.
+There are several ways to model different aspects of software systems. This means that you have to think about what you want to model, why, and then select an appropriate modeling approach. This also means that it is unusual to model an entire system in detail, rather focus on either really detailed models for specific parts, and/or overview model that gives the broad idea/structure of the system.
 Models can be used for different purposes, for example, they can provide a blueprint for future implementation, they can be used as a tool to understand implementation that is already there and they can be used to find weaknesses/flaws/missing aspects in the requirements.
 
 In this task, we will model the behavior of the system using a UML state machine. A state machine is basically a graph of states and transitions between these states. Transitions are labeled with events that guide what transition should be used. The state machine approach of modeling is very useful to understand flaws (missing behavior) in the system behavior (i.e. what will happen if this event occurs in this state).
+
+State machines are very useful and can be used to analyze requirements, do formal models and verification of behavior. If sufficiently detailed the code can be generated from state machines, so there may be a direct mapping of states and transitions in a state machine to an implementation. State machines are also related to [automata theory](https://en.wikipedia.org/wiki/Automata_theory) the foundational principles of computer science.
 
 ### Example
 Based on the three use cases for the game a state machine will look something like the [Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing). We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.

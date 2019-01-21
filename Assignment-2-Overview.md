@@ -14,7 +14,7 @@ The Use Cases themselves are text describing the flow of events in the form of s
 
 Separate the actor and system behavior. A good rule of thumb is to have one step actor and one step system.
 
-Avoid specifying how things are done focus on what. Too much how makes the requirement fragile and hard to read.
+Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much how makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that becomes available as the project progress (premature decisions).
 * Avoid exact user interface constructs (avoid words like clicks, list, table, form etc), instead, focus on what the user can do and see (not how this is presented or interacted with).
 * Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior.
 

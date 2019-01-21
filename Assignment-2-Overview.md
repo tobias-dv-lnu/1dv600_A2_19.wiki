@@ -95,7 +95,7 @@ If time permits you may start implementing some of the extended features you may
 ## Task Modeling Structure
 In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a file as a common denominator.
 
-While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. 
+While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. You should then, of course, use the correct UML notation (ie. dashed line open arrowhead for dependency) or your diagram will mean something else.
 
 [Example Class Diagram](https://docs.google.com/drawings/d/13sjzrNTBUGgx78f8yL57BOnl5wnA2QOvoDmhva49Ns4/edit?usp=sharing)
 

@@ -70,7 +70,7 @@ Write a fully dressed use case for a _basic_ version of requirement UC 2 Play Ga
 
 For a _chanse_ to get a higher grade on this task, you should also write a fully dressed use case for some other major feature of your game, this may be an extended version of "Play Game" if you have some ideas on enhanced gameplay. 
 
-## Task Modeling Behavior
+# Task 3 Modeling Behavior
 
 There are several ways to model different aspects of software systems. This means that you have to think about what you want to model, why, and then select an appropriate modeling approach. This also means that it is unusual to model an entire system in detail, rather focus on either really detailed models for specific parts, and/or overview model that gives the broad idea/structure of the system.
 Models can be used for different purposes, for example, they can provide a blueprint for future implementation, they can be used as a tool to understand implementation that is already there and they can be used to find weaknesses/flaws/missing aspects in the requirements.
@@ -79,27 +79,27 @@ In this task, we will model the behavior of the system using a UML state machine
 
 State machines are very useful and can be used to analyze requirements, do formal models and verification of behavior. If sufficiently detailed the code can be generated from state machines, so there may be a direct mapping of states and transitions in a state machine to an implementation. State machines are also related to [automata theory](https://en.wikipedia.org/wiki/Automata_theory) the foundational principles of computer science.
 
-### Example
+## Example
 Based on the three use cases for the game a state machine will look something like the [Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing). We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
 
-### Todo: Play Game State Machine
+## Todo: Play Game State Machine
 Create a state machine for playing the game (Play Game use case as described in the task above). Create this as a separate diagram, but remember that it must handle the "Terminate" event.
 
 For a _chanse_ to get a higher grade on this task, you should extend the state machine with all other states and transitions according to your extended use case model. This should be done in a separate diagram.
 
-### Todo: Implement
+## Todo: Implement
 Implement what you have modeled (basic version), you should now be able to navigate the menu and play the game. Do **not** spend time on the drawing of the "hangman", instead just present the number of attempts left as a number. You can refine this at a later stage.
 
 If time permits you may start implementing some of the extended features you may have modeled.
 
-## Task Modeling Structure
+# Task 4 Modeling Structure
 In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a file as a common denominator.
 
 While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. You should then, of course, use the correct UML notation (ie. dashed line open arrowhead for dependency) or your diagram will mean something else.
 
 [Example Class Diagram](https://docs.google.com/drawings/d/13sjzrNTBUGgx78f8yL57BOnl5wnA2QOvoDmhva49Ns4/edit?usp=sharing)
 
-### Todo: Class Diagram
+## Todo: Class Diagram
 Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram.
 
 # What to hand in

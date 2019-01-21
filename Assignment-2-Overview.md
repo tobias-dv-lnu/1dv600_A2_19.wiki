@@ -6,7 +6,7 @@ Estimate the time for the assignment completion in your time log. I.e. read the 
 # Task 2 - Requirements
 It is important to get a feeling for what needs to be done at some level of detail before deciding on how to do it. To aid in this we collect requirements in different forms. In this project, Use Cases will be the primary artifact for dealing with requirements.
 
-In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization on what our system is supposed to do, who use the system (primary actors) and what our system relies on upon (secondary actors).
+In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization on what our system is supposed to do, who use the system (primary actors) and what our system relies on upon (supporting actors).
 
 The Use Cases themselves are text describing the flow of events in the form of scenarios. In some cases, the level of detail can be very high (fully dressed style) in others a sentence or two may suffice (casual style) or maybe even just the name says all (named style). Usually, there are a bunch of use cases in the project at different levels of detail, some will remain at the named or casual level others will need to get fully dressed.
 

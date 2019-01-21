@@ -88,7 +88,7 @@ Create a state machine for playing the game (Play Game use case as described in 
 For a _chanse_ to get a higher grade on this task, you should extend the state machine with all other states and transitions according to your extended use case model. This should be done in a separate diagram.
 
 ### Todo: Implement
-Implement what you have modeled (basic version), you should now be able to navigate the menu and play the game. Do **not** spend time on the "hangman" drawing, instead just present the number of attempts left as a number. You can refine this at a later stage.
+Implement what you have modeled (basic version), you should now be able to navigate the menu and play the game. Do **not** spend time on the drawing of the "hangman", instead just present the number of attempts left as a number. You can refine this at a later stage.
 
 If time permits you may start implementing some of the extended features you may have modeled.
 

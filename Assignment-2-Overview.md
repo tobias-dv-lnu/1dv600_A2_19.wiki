@@ -12,13 +12,18 @@ The Use Cases themselves are text describing the flow of events in the form of s
 
 All artifacts (text, diagrams, pictures etc) used to capture requirements are called the Use Case Model.
 
-## Rules for writing good scenarios
+## Rules for writing good use case and scenarios
+
+Use Cases should primarily focus on actor goals, and be named as an active verb phrase. Use cases should simply be something that the actor "wants" to do.
 
 Separate the actor and system behavior. A good rule of thumb is to have one step actor and one step system.
 
 Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much how makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that become available as the project progress (premature decisions).
-* Avoid exact user interface constructs (avoid words like clicks, list, table, form etc), instead, focus on what the user can do and see (not how this is presented or interacted with).
-* Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior.
+* Avoid exact user interface constructs (avoid words like clicks, list, table, form etc), instead, focus on what the user can do and see (not how this is presented or interacted with). This is called essential style.
+* Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior. The system is a black box.
+* In general keep it short and focused, avoid extra words.
+
+Larman provides a [good and in depth guidelines on actors, use cases and scenarios.](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf).
 
 ## Example
 In the basic [Hangman Use Case Diagram](https://docs.google.com/drawings/d/1qA-v401mk8plPYP4ySIL6nLmPY9k3jFe7C7tpW_vVng/edit?usp=sharing), there are only one actor (Gamer) and three use cases (Start, Play and Quit Game). The Start Game and Quit Game use cases are really mostly out of necessity (often called sub-function level), and Play Game is what the Gamer actually wants to do (often called user goal level). While both Start and Quit are quite self-explanatory in themselves they will be used as simple examples of fully dressed use cases.

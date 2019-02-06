@@ -4,7 +4,7 @@ In this assignment, you will start to realize the project. The goal is to have a
 Estimate the time for the assignment completion in your time log. I.e. read the assignment, break it down into chunks and estimate the time for these chunks. Remember to track the actual time as you progress.
 
 # Task 2 - Requirements
-It is important to get a feeling for what needs to be done at some level of detail before deciding on how to do it. To aid in this we collect requirements in different forms. In this project, Use Cases will be the primary artifact for dealing with requirements.
+It is important to get a feeling for what needs to be done at some level of detail before deciding on when and how to do it. To aid in this we collect requirements in different forms. In this project, Use Cases will be the primary artifact for dealing with requirements.
 
 In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization on what our system is supposed to do, who use the system (primary actors) and what our system relies on upon (supporting actors).
 
@@ -12,21 +12,21 @@ The Use Cases themselves are text describing the flow of events in the form of s
 
 All artifacts (text, diagrams, pictures etc) used to capture requirements are called the Use Case Model.
 
-## Rules for writing good use case and scenarios
+## Guidelines for writing good use case and scenarios
 
-Use Cases should primarily focus on actor goals, and be named as an active verb phrase. Use cases should simply be something that the actor "wants" to do.
+Use Cases should primarily focus on actor goals, and be named as an active verb phrase. Use cases should simply be something that the actor "wants" to do. Lower level use cases can be a part of use case modeling but this should not be the primary activity.
 
 Separate the actor and system behavior. A good rule of thumb is to have one step actor and one step system.
 
-Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much how makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that become available as the project progress (premature decisions).
+Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much "how" makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that become available as the project progress (premature decisions).
 * Avoid exact user interface constructs (avoid words like clicks, list, table, form etc), instead, focus on what the user can do and see (not how this is presented or interacted with). This is called essential style.
 * Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior. The system is a black box.
-* In general keep it short and focused, avoid extra words.
+*, In general, keep it short and focused, avoid extra words.
 
-Larman provides a [good and in depth guidelines on actors, use cases and scenarios.](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf).
+Larman provides a [good and in-depth guidelines on actors, use cases and scenarios.](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf).
 
 ## Example
-In the basic [Hangman Use Case Diagram](https://docs.google.com/drawings/d/1qA-v401mk8plPYP4ySIL6nLmPY9k3jFe7C7tpW_vVng/edit?usp=sharing), there are only one actor (Gamer) and three use cases (Start, Play and Quit Game). The Start Game and Quit Game use cases are really mostly out of necessity (often called sub-function level), and Play Game is what the Gamer actually wants to do (often called user goal level). While both Start and Quit are quite self-explanatory in themselves they will be used as simple examples of fully dressed use cases.
+In the basic [Hangman Use Case Diagram](https://docs.google.com/drawings/d/1qA-v401mk8plPYP4ySIL6nLmPY9k3jFe7C7tpW_vVng/edit?usp=sharing), there is only one actor (Gamer) and three use cases (Start, Play and Quit Game). The Start Game and Quit Game use cases are really mostly out of necessity (often called sub-function level), and Play Game is what the Gamer actually wants to do (often called user goal level). While both Start and Quit are quite self-explanatory in themselves they will be used as simple examples of fully dressed use cases.
 
 ### UC 1 Start Game
 

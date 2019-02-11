@@ -42,7 +42,7 @@ Postcondition: the game menu is shown.
 
 _Repeat from step 2_
 
-####Alternative scenarios
+#### Alternative scenarios
 3.1 The Gamer makes the choice to quit the game.
   1. The system quits the game (see Use Case 2)
 

@@ -113,7 +113,7 @@ Note that there should not be any links to external tools etc. You need to save 
 
 * Time Log
 * Updated Use Case Diagram
-* Fully Dressed use case diagram for "Play Game" use case.
+* Fully Dressed use case for "Play Game" use case.
 * Extended Use Case Model (for a higher grade).
 * State Machine Diagram for "Play Game"
 * Extended State Machine (for a higher grade).

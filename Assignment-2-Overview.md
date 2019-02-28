@@ -111,6 +111,8 @@ Create a class diagram from your implementation. Each class should represent one
 This should be present under a release named "Assignment 2" in your repository.
 Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
 
+This should all be neatly organized in common file formats that can be opened in the web-browser and not require download of files and opening external programs.
+
 * Time Log
 * Updated Use Case Diagram
 * Fully Dressed Use Case for "Play Game" use case.

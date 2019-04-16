@@ -111,7 +111,7 @@ Create a class diagram from your implementation. Each class should represent one
 This should be present under a release named "Assignment 2" in your repository.
 Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
 
-This should all be neatly organized in common file formats that can be opened in the web-browser and **not **require any download of files and opening external programs.
+This should all be neatly organized in common file formats that can be opened in the web-browser and **not** require any download of files and opening external programs.
 
 **OBS! Any required download of files means you have automatically failed the assignment.**
 

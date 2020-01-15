@@ -1,25 +1,29 @@
 In this assignment, you will start to realize the project. The goal is to have a somewhat playable version of the game at the end of this assignment.
 
 # Task 1 - Planning
-Estimate the time for the assignment completion in your time log. I.e. read the assignment, break it down into chunks and estimate the time for these chunks. Remember to track the actual time as you progress.
+Read the assignment, break it down into tasks and estimate the time for these tasks. Remember to track the actual time as you progress. If you estimate a task to be bigger than you can manage in one "session" ie 4-6h you should consider breaking it down into smaller tasks. Try to have some easy to evaluate criteria to know if your task is done.
 
 # Task 2 - Requirements
-It is important to get a feeling for what needs to be done at some level of detail before deciding on when and how to do it. To aid in this we collect requirements in different forms. In this project, Use Cases will be the primary artifact for dealing with requirements.
+It is important to get a feeling for what needs to be done at some level of detail before deciding on when and how to do it. To aid in this we collect requirements in different forms. In this assignment, Use Cases will be the primary artifact for dealing with requirements.
 
-In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization on what our system is supposed to do, who use the system (primary actors) and what our system relies on upon (supporting actors).
+In UML the Use Case diagram is used to get an overview of the Use Cases and the Actors (Primary and Supporting). This diagram can help us get a visualization over what our system is supposed to do, who uses the system (primary actors) and what our system relies on upon (supporting actors).
 
 The Use Cases themselves are text describing the flow of events in the form of scenarios. In some cases, the level of detail can be very high (fully dressed style) in others a sentence or two may suffice (casual style) or maybe even just the name says all (named style). Usually, there are a bunch of use cases in the project at different levels of detail, some will remain at the named or casual level others will need to get fully dressed.
 
-All artifacts (text, diagrams, pictures etc) used to capture requirements are called the Use Case Model.
+All artifacts (text, diagrams, pictures, etc.) used to capture requirements are collectively called the Use Case Model.
 
 ## Guidelines for writing good use case and scenarios
 
-Use Cases should primarily focus on actor goals, and be named as an active verb phrase. Use cases should simply be something that the actor "wants" to do. Lower level use cases can be a part of use case modeling but this should not be the primary activity.
+Use Cases should primarily focus on actor goals, and be named as an _active verb phrase_. Use cases should simply be something that the actor "wants" to do. Lower level use cases can be a part of use case modeling but this should not be the primary activity.
 
-Separate the actor and system behavior. A good rule of thumb is to have one step actor and one step system.
+It is tricky to get the right level of the use cases, but there are three rules of thumb to help. The _Boss Test_ would your boss be happy if you performed the use case 100 times in your working day? E.g. "I have _logged in_ 100 times today." is probably not something that would make your boss happy, it is too low level.
+The Essential Business Process (EBP) test, is the use case performed by one person during "one" time and does it leave the system in "one" well-defined state? E.g. "A return item use case involves the customer issuing a return request, posting the item, a technician evaluating the item, and finally issuing a refund". While this can be an interesting flow of events from a business perspective (i.e. what is our process for handling returns) it is a too high level for a use case.
+The size test; is the size of the main scenario in the use case too small (e.g. less than 3 steps) then it is probably a secondary scenario in some other use case. Is it too big (e.g. > 15 steps) then it should probably be divided.
+ 
+Separate the actor and system behavior. A good rule of thumb is to have one step actor and one-step system.
 
 Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much "how" makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that become available as the project progress (premature decisions).
-* Avoid exact user interface constructs (avoid words like clicks, list, table, form etc), instead, focus on what the user can do and see (not how this is presented or interacted with). This is called essential style.
+* Avoid exact user interface constructs (avoid words like clicks, list, table, form, etc), instead, focus on what the user can do and see (not how this is presented or interacted with). This is called _essential style_.
 * Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior. The system is a black box.
 *, In general, keep it short and focused, avoid extra words.
 
@@ -68,10 +72,25 @@ Postcondition: The game is terminated.
 ## Todo - Expand the use case model
 Add any other Actors and/or Use Cases based on your vision to the Use Case Diagram. Note that this does not mean that you "promise" to fulfill these but rather that you are thinking about them in your future project.
 
+Checklist:
+* Have you named the use cases using an active verb phrase?
+* Are the use cases on the correct level (user goal)?
+* Is the diagram a correct Use Case diagram, basically the actor should have an association to each use case (do not use any advanced use case modeling techniques).
+
 For a _chanse_ to get a higher grade on this task, you must present significant additions to the basic use cases. Feel free to update your vision accordingly.
 
 ## Todo - Fully Dressed use case
-Write a fully dressed use case for a _basic_ version of requirement UC 2 Play Game. Note that there should be an option to quit the game (i.e. execute UC 3) and go back to the main menu when playing.
+Write a fully dressed use case for a _basic_ version of the requirement UC 2 Play Game. Note that there should be an option to quit the game (i.e. execute UC 3) and go back to the main menu when playing.
+
+Checklist:
+* Are the post and precondition specified?
+* Do you start with a trigger?
+* Do you use the essential style in each step?
+* Do you have every other step system - actor?
+* Can you simplify the text?
+* Any technical words that are not needed?
+* Do secondary scenarios hook into the main scenario correctly?
+* Do you pass the size test?
 
 For a _chanse_ to get a higher grade on this task, you should also write a fully dressed use case for some other major feature of your game, this may be an extended version of "Play Game" if you have some ideas on enhanced gameplay. 
 

@@ -107,7 +107,12 @@ State machines are very useful and can be used to analyze requirements, do forma
 Based on the three use cases for the game a state machine will look something like the [Hangman State Chart ](https://docs.google.com/drawings/d/1-47K2AEEt0TmVNyNMp72s43qD3EbAUdcpxyTMwTPDqA/edit?usp=sharing). We can see that all use cases have been tied together in a model and that the events in this model are basically the user inputs. Note that a guard is needed in the Confirm Termination state to know if the "No" event should transition back to the "Main Menu" state or the "Play Game" state.
 
 ## Todo: Play Game State Machine
-Create a state machine for playing the game (Play Game use case as described in the task above). Create this as a separate diagram, but remember that it must handle the "Terminate" event.
+Create a state machine for playing the game (Play Game use case as described in the task above). Create this as a separate diagram, but remember that it must handle the "Terminate" event. This machine should show how the user guesses the characters in the word and wins or looses.
+
+Checklist:
+* Every state should have at least one outgoing transition (or the machine will get stuck)
+* Every transition should be unique (event and possible guard) for a state (the machine must be deterministic i.e. behave exactly the same given the same sequence of events).
+* Every state should wait for some event, and not "auto" transition to some other state, if you want to show what happens you can use an action.
 
 For a _chanse_ to get a higher grade on this task, you should extend the state machine with all other states and transitions according to your extended use case model. This should be done in a separate diagram.
 
@@ -117,14 +122,20 @@ Implement what you have modeled (basic version), you should now be able to navig
 If time permits you may start implementing some of the extended features you may have modeled.
 
 # Task 4 Modeling Structure
-In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a file as a common denominator.
+In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a source code file as a common denominator.
 
 While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. You should then, of course, use the correct UML notation (ie. dashed line open arrowhead for dependency) or your diagram will mean something else.
 
 [Example Class Diagram](https://docs.google.com/drawings/d/13sjzrNTBUGgx78f8yL57BOnl5wnA2QOvoDmhva49Ns4/edit?usp=sharing)
 
 ## Todo: Class Diagram
-Create a class diagram from your implementation. Each class should represent one file in your code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram.
+Create a class diagram from your implementation. Each class should represent one file in your source code, each function/method should be an operation in the class. If a file uses/calls/needs another file in your project add a dependency to it in the class diagram.
+
+Checklist:
+* One source code file is one class
+* The Name of the class is the name of file without file extension (i.e. no .js or .java)
+* Classes are connected using a dependency with correct UML notation. It would be unlikely that any class is not using or used by some other class.
+
 
 # What to hand in
 This should be present under a release named "Assignment 2" in your repository.

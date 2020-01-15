@@ -75,7 +75,7 @@ Add any other Actors and/or Use Cases based on your vision to the Use Case Diagr
 Checklist:
 * Have you named the use cases using an active verb phrase?
 * Are the use cases on the correct level (user goal)?
-* Is the diagram a correct Use Case diagram, basically the actor should have an association to each use case (do not use any advanced use case modeling techniques).
+* Is the diagram a correct Use Case diagram? The use case diagram is not a flow chart: if one use case references another use-case use the includes dependency, but in general this is done _after _you have written the actual use case text.
 
 For a _chanse_ to get a higher grade on this task, you must present significant additions to the basic use cases. Feel free to update your vision accordingly.
 

@@ -16,16 +16,19 @@ All artifacts (text, diagrams, pictures, etc.) used to capture requirements are 
 
 Use Cases should primarily focus on actor goals, and be named as an _active verb phrase_. Use cases should simply be something that the actor "wants" to do. Lower level use cases can be a part of use case modeling but this should not be the primary activity.
 
-It is tricky to get the right level of the use cases, but there are three rules of thumb to help. The _Boss Test_ would your boss be happy if you performed the use case 100 times in your working day? E.g. "I have _logged in_ 100 times today." is probably not something that would make your boss happy, it is too low level.
-The Essential Business Process (EBP) test, is the use case performed by one person during "one" time and does it leave the system in "one" well-defined state? E.g. "A return item use case involves the customer issuing a return request, posting the item, a technician evaluating the item, and finally issuing a refund". While this can be an interesting flow of events from a business perspective (i.e. what is our process for handling returns) it is a too high level for a use case.
-The size test; is the size of the main scenario in the use case too small (e.g. less than 3 steps) then it is probably a secondary scenario in some other use case. Is it too big (e.g. > 15 steps) then it should probably be divided.
+It is tricky to get the right level of the use cases, but there are three rules of thumb to help.
+* The _Boss Test_ would your boss be happy if you performed the use case 100 times in your working day? E.g. "I have _logged in_ 100 times today." is probably not something that would make your boss happy, it is too low level. To move from a low level you can ask the question _why_. Why have you logged in? -So that I can handle the product returns. It is then likely that "Handle Product Return" is a more appropriate use case level.
+
+* The _Essential Business Process (EBP) Test_, is the use case performed by one person during "one" time and does it leave the system in "one" well-defined state? E.g. "A return item use case involves the customer, a delivery company, a technician evaluating the item, and finally issuing a refund". While this can be an interesting flow of events from a business perspective (i.e. what is our process for handling returns) but it is a too high level for a use case. To move from a high level use case you can ask the question _how_. How does the customer return an item? - First the customer issues a request to return the item. "Request Return" is then likely an appropriate level use case.
+
+* The size test; is the size of the main scenario in the use case too small (e.g. less than 3 steps) then it is probably a secondary scenario in some other use case. Is it too big (e.g. > 15 steps) then it should probably be divided.
  
 Separate the actor and system behavior. A good rule of thumb is to have one step actor and one-step system.
 
 Avoid specifying _how_ things are done focus on _what_ is done and _what_ information is needed (input) and what information is presented (output). Too much "how" makes the requirement fragile (prone to change), hard to read and can hinder from using technical opportunities that become available as the project progress (premature decisions).
 * Avoid exact user interface constructs (avoid words like clicks, list, table, form, etc), instead, focus on what the user can do and see (not how this is presented or interacted with). This is called _essential style_.
 * Avoid specifying technical details (avoid words like database, xml, json), instead, focus on the desired behavior. The system is a black box.
-*, In general, keep it short and focused, avoid extra words.
+* In general, keep it short and focused, avoid extra words.
 
 Larman provides a [good and in-depth guidelines on actors, use cases and scenarios.](http://www.craiglarman.com/wiki/downloads/applying_uml/larman-ch6-applying-evolutionary-use-cases.pdf).
 

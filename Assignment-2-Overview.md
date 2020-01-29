@@ -3,6 +3,8 @@ In this assignment, you will start to realize the project. The goal is to have a
 # Task 1 - Planning
 Read the assignment, break it down into tasks and estimate the time for these tasks. Remember to track the actual time as you progress. If you estimate a task to be bigger than you can manage in one "session" ie 4-6h you should consider breaking it down into smaller tasks. Try to have some easy to evaluate criteria to know if your task is done.
 
+This assignment has some optional parts if you are aiming for a higher grade. When planning structure you plan in two iterations, one for the passing grade and one for the higher grade. If you (after completing the passing grade tasks) go for the higher grade you create a new plan for this iteration with tasks for completing the higher grades.
+
 # Task 2 - Requirements
 It is important to get a feeling for what needs to be done at some level of detail before deciding on when and how to do it. To aid in this we collect requirements in different forms. In this assignment, Use Cases will be the primary artifact for dealing with requirements.
 
@@ -95,6 +97,7 @@ Checklist:
 * Do secondary scenarios hook into the main scenario correctly?
 * Do you pass the size test?
 
+## Higher grade
 For a _chanse_ to get a higher grade on this task, you should also write a fully dressed use case for some other major feature of your game, this may be an extended version of "Play Game" if you have some ideas on enhanced gameplay. 
 
 # Task 3 Modeling Behavior
@@ -117,15 +120,24 @@ Checklist:
 * Every transition should be unique (event and possible guard) for a state (the machine must be deterministic i.e. behave exactly the same given the same sequence of events).
 * Every state should wait for some event, and not "auto" transition to some other state, if you want to show what happens you can use an action.
 
+## Higher grade
 For a _chanse_ to get a higher grade on this task, you should extend the state machine with all other states and transitions according to your extended use case model. This should be done in a separate diagram.
 
-## Todo: Implement
-Implement what you have modeled (basic version), you should now be able to navigate the menu and play the game. Do **not** spend time on the drawing of the "hangman", instead just present the number of attempts left as a number. You can refine this at a later stage.
+# Task: 4 Implement
+Using the knowledge of what the user wants to do (our use cases) and how the system should behave (our state machines) we can now make good implementation decisions. However, sometimes you also realize that you have missed something when diving into the details of implementation. In such cases, you go back and update the models so that requirements, behavior, and implementation are in synch. Remember that in real life other developers (e.g. testers) use the information in the models so if this is wrong they may make the wrong decisions.
 
-If time permits you may start implementing some of the extended features you may have modeled.
+## TODO: Coding
+Implement the basic menu flow, you should now be able to navigate the menu and move according to the state machine. Remember to update previous models if appropriate.
 
-# Task 4 Modeling Structure
-In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a source code file as a common denominator.
+## Higher grade
+Implement a basic version of playing the game. Do **not** spend time on the drawing of the "hangman", instead just present the number of attempts left as a number. You can refine this at a later iteration. 
+
+If time permits you may also start implementing some of the extended features you may have modeled.
+
+Remember to update previous models if appropriate.
+
+# Task 5 Modeling Structure
+In software projects, it is important to divide the source code in some way. The basic way is to put related functionality in the same file. This makes it easier to divide work among several people as well as keeping things somewhat tidy. Depending on the paradigm used in the implementation you may have packages (directories), classes (files), modules (files) etc. As we are using a mix of paradigms in this course we will settle on the concept of a source code file as a common denominator.
 
 While not fully standard we can use the UML class diagram to model the files and the dependencies between them. This will let us see the structure of the implementation and how it is divided. There are several relations in the UML class diagram, while not precise they may all be modeled by a dependency. You should then, of course, use the correct UML notation (ie. dashed line open arrowhead for dependency) or your diagram will mean something else.
 
@@ -139,20 +151,22 @@ Checklist:
 * The Name of the class is the name of file without file extension (i.e. no .js or .java)
 * Classes are connected using a dependency with correct UML notation. It would be unlikely that any class is not using or used by some other class.
 
+## Higher Grades
+Update the class diagram with the extended implementation.
 
 # What to hand in
-This should be present under a release named "Assignment 2" in your repository.
+This should be present under a tag named "Assignment 2" in your repository.
 Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
 
 This should all be neatly organized in common file formats that can be opened in the web-browser and **not** require any download of files and opening external programs.
 
 **OBS! Any required download of files means you have automatically failed the assignment.**
 
-* Time Log
+* Plan and Time Log
 * Updated Use Case Diagram
 * Fully Dressed Use Case for "Play Game" use case.
 * Extended Use Case Model (for a higher grade).
-* State Machine Diagram for "Play Game"
-* Extended State Machine (for a higher grade).
+* Machine Diagram(s) for "Play Game"
+* State Machine(s)
 * Implementation
 * Class diagram

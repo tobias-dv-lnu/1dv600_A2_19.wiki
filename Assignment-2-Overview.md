@@ -1,5 +1,7 @@
 In this assignment, you will start to realize the project. The goal is to have a somewhat playable version of the game at the end of this assignment.
 
+Your repository for this assignment should contain a README.md with either the result for a task directly in the text or with a link to a file in your own repository. I.e. you can choose to link to a pdf or something similar.
+
 # Task 1 - Planning
 Read the assignment, break it down into tasks and estimate the time for these tasks. Remember to track the actual time as you progress. If you estimate a task to be bigger than you can manage in one "session" ie 4-6h you should consider breaking it down into smaller tasks. Try to have some easy to evaluate criteria to know if your task is done.
 
@@ -158,9 +160,11 @@ Update the class diagram with the extended implementation.
 This should be present under a tag named "Assignment 2" in your repository.
 Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
 
-This should all be neatly organized in common file formats that can be opened in the web-browser and **not** require any download of files and opening external programs.
+This should all be neatly organized in common file formats that can be opened in a standard web-browser and **not** require any download of files and opening external programs (this includes the MS Office suite).
 
 **OBS! Any required download of files means you have automatically failed the assignment.**
+
+Your repository for this assignment should contain a README.md with either the result for a task directly in the text or with a link to a file in your own repository. I.e. you can choose to link to a pdf or something similar.
 
 * Plan and Time Log
 * Updated Use Case Diagram

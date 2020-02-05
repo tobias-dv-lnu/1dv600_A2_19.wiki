@@ -84,6 +84,7 @@ Checklist:
 * Are the use cases on the correct level (user goal)?
 * Is the diagram a correct Use Case diagram? The use case diagram is not a flow chart: if one use case references another use-case use the includes dependency, but in general this is done _after _you have written the actual use case text.
 
+### Higher Grade ###
 For a _chanse_ to get a higher grade on this task, you must present significant additions to the basic use cases. Feel free to update your vision accordingly.
 
 ## Todo - Fully Dressed use case

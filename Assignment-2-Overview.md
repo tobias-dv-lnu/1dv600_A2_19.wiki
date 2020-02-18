@@ -55,7 +55,7 @@ _Repeat from step 2_
 
 #### Alternative scenarios
 3.1 The Gamer makes the choice to quit the game.
-  1. The system quits the game (see Use Case 2)
+  1. The system quits the game (see Use Case 3)
 
 4.1 Invalid menu choice
   1. The system presents an error message.

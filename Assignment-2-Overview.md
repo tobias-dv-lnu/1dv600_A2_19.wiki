@@ -158,7 +158,7 @@ Checklist:
 Update the class diagram with the extended implementation.
 
 # What to hand in
-This should be present under a tag named "Assignment 2" in your repository.
+This should be present under in your repository in gitlab, follow the [instructions on how to submit the assignment](https://gitlab.lnu.se/instructions/get-started/blob/master/submit-an-assignment.md).
 Note that there should not be any links to external tools etc. You need to save the end result of for example images in your repository.
 
 This should all be neatly organized in common file formats that can be opened in a standard web-browser and **not** require any download of files and opening external programs (this includes the MS Office suite).
@@ -171,7 +171,6 @@ Your repository for this assignment should contain a README.md with either the r
 * Updated Use Case Diagram
 * Fully Dressed Use Case for "Play Game" use case.
 * Extended Use Case Model (for a higher grade).
-* Machine Diagram(s) for "Play Game"
-* State Machine(s)
+* Machine Diagram(s) for "Play Game" and possibly higher grades
 * Implementation
 * Class diagram

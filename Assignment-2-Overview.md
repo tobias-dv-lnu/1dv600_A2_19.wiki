@@ -91,12 +91,12 @@ For a _chanse_ to get a higher grade on this task, you must present significant 
 Write a fully dressed use case for a _basic_ version of the requirement UC 2 Play Game. Note that there should be an option to quit the game (i.e. execute UC 3) and go back to the main menu when playing.
 
 Checklist:
-* Are the post and precondition specified?
+* Are the post and precondition specified (it is ok to specify none)?
 * Do you start with a trigger?
 * Do you use the essential style in each step?
-* Do you have every other step system - actor?
+* Do you have every other step actor - system?
 * Can you simplify the text?
-* Any technical words that are not needed?
+* Any technical words/decisions that are not needed (i.e. do you treat the system as a black box)?
 * Do secondary scenarios hook into the main scenario correctly?
 * Do you pass the size test?
 
